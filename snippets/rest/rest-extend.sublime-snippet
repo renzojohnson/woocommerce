@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_rest_prepare_product_object', function ( \$response, \$product, \$request ) {
+	\$response->data['${{1:custom_field}}'] = \$product->get_meta( '${{2:_custom_key}}' );
+	return \$response;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:rest:extend</tabTrigger>
+    <scope>source.php</scope>
+    <description>Extend WC REST response</description>
+</snippet>

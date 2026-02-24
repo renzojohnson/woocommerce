@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_after_shop_loop_item', function () {
+	global \$product;
+	${{1:// After each product in loop.}}
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:action:after_shop_loop_item</tabTrigger>
+    <scope>source.php</scope>
+    <description>After each product in loop</description>
+</snippet>

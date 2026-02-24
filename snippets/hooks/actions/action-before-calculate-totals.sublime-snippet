@@ -1,0 +1,17 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_before_calculate_totals', function ( \$cart ) {
+	if ( is_admin() && ! defined( 'DOING_AJAX' ) ) {
+		return;
+	}
+	${{1:// Modify cart items before totals.}}
+	foreach ( \$cart->get_cart() as \$cart_item ) {
+		${{2:// \$cart_item['data']->set_price( \$new_price );}}
+	}
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:action:before_calculate_totals</tabTrigger>
+    <scope>source.php</scope>
+    <description>Before cart totals calculate</description>
+</snippet>

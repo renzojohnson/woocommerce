@@ -1,0 +1,17 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_product_options_general_product_data', function () {
+	woocommerce_wp_text_input( array(
+		'id'          => '${{1:_custom_field}}',
+		'label'       => __( '${{2:Custom Field}}', '${{3:your-textdomain}}' ),
+		'description' => __( '${{4:Enter a custom value.}}', '${{3}}' ),
+		'desc_tip'    => true,
+		'type'        => '${{5:text}}',
+	) );
+} );
+$0
+]]></content>
+    <tabTrigger>wc:admin:product_panel</tabTrigger>
+    <scope>source.php</scope>
+    <description>Product options panel fields</description>
+</snippet>

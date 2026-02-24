@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_single_product_summary', function () {
+	global \$product;
+	${{1:// Custom content in product summary.}}
+	$0
+}, ${{2:25}} );
+]]></content>
+    <tabTrigger>wc:action:single_product_summary</tabTrigger>
+    <scope>source.php</scope>
+    <description>Single product summary area</description>
+</snippet>

@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_calculated_total', function ( \$total, \$cart ) {
+	${{1:// Modify final cart total.}}
+	return \$total;
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:filter:calculated_total</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify cart calculated total</description>
+</snippet>

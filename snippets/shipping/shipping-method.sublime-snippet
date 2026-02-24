@@ -1,0 +1,51 @@
+<snippet>
+    <content><![CDATA[
+class ${{1:WC_Shipping_Custom}} extends WC_Shipping_Method {
+
+	public function __construct( \$instance_id = 0 ) {
+		\$this->id                 = '${{2:custom_shipping}}';
+		\$this->instance_id        = absint( \$instance_id );
+		\$this->method_title       = __( '${{3:Custom Shipping}}', '${{4:your-textdomain}}' );
+		\$this->method_description = __( '${{5:Custom shipping method.}}', '${{4}}' );
+		\$this->supports           = array( 'shipping-zones', 'instance-settings' );
+		\$this->enabled            = 'yes';
+		\$this->title              = __( '${{3}}', '${{4}}' );
+
+		\$this->init();
+	}
+
+	public function init() {
+		\$this->init_form_fields();
+		\$this->init_settings();
+		add_action( 'woocommerce_update_options_shipping_' . \$this->id, array( \$this, 'process_admin_options' ) );
+	}
+
+	public function init_form_fields() {
+		\$this->instance_form_fields = array(
+			'cost' => array(
+				'title'   => __( 'Cost', '${{4}}' ),
+				'type'    => 'price',
+				'default' => '${{6:5.00}}',
+			),
+		);
+	}
+
+	public function calculate_shipping( \$package = array() ) {
+		\$this->add_rate( array(
+			'id'    => \$this->get_rate_id(),
+			'label' => \$this->title,
+			'cost'  => \$this->get_option( 'cost', ${{6}} ),
+		) );
+	}
+}
+
+add_filter( 'woocommerce_shipping_methods', function ( \$methods ) {
+	\$methods['${{2}}'] = '${{1}}';
+	return \$methods;
+} );
+$0
+]]></content>
+    <tabTrigger>wc:shipping:method</tabTrigger>
+    <scope>source.php</scope>
+    <description>Shipping method class scaffold</description>
+</snippet>

@@ -1,0 +1,14 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_email_attachments', function ( \$attachments, \$email_id, \$order, \$email ) {
+	if ( '${{1:customer_completed_order}}' === \$email_id ) {
+		\$attachments[] = ${{2:WP_CONTENT_DIR . '/uploads/terms.pdf'}};
+	}
+	return \$attachments;
+	$0
+}, 10, 4 );
+]]></content>
+    <tabTrigger>wc:filter:email_attachments</tabTrigger>
+    <scope>source.php</scope>
+    <description>Add email attachments</description>
+</snippet>

@@ -1,0 +1,51 @@
+<snippet>
+    <content><![CDATA[
+class ${{1:WC_Gateway_Custom}} extends WC_Payment_Gateway {
+
+	public function __construct() {
+		\$this->id                 = '${{2:custom_gateway}}';
+		\$this->method_title       = __( '${{3:Custom Gateway}}', '${{4:your-textdomain}}' );
+		\$this->method_description = __( '${{5:Custom payment gateway.}}', '${{4}}' );
+		\$this->has_fields         = ${{6:false}};
+		\$this->supports           = array( 'products' );
+
+		\$this->init_form_fields();
+		\$this->init_settings();
+		\$this->title   = \$this->get_option( 'title' );
+		\$this->enabled = \$this->get_option( 'enabled' );
+
+		add_action( 'woocommerce_update_options_payment_gateways_' . \$this->id, array( \$this, 'process_admin_options' ) );
+	}
+
+	public function init_form_fields() {
+		\$this->form_fields = array(
+			'enabled' => array(
+				'title'   => __( 'Enable/Disable', '${{4}}' ),
+				'type'    => 'checkbox',
+				'label'   => __( 'Enable ${{3}}', '${{4}}' ),
+				'default' => 'no',
+			),
+			'title' => array(
+				'title'   => __( 'Title', '${{4}}' ),
+				'type'    => 'text',
+				'default' => __( '${{3}}', '${{4}}' ),
+			),
+		);
+	}
+
+	public function process_payment( \$order_id ) {
+		\$order = wc_get_order( \$order_id );
+		\$order->payment_complete();
+		WC()->cart->empty_cart();
+		return array(
+			'result'   => 'success',
+			'redirect' => \$this->get_return_url( \$order ),
+		);
+	}
+}
+$0
+]]></content>
+    <tabTrigger>wc:checkout:gateway</tabTrigger>
+    <scope>source.php</scope>
+    <description>Payment gateway scaffold</description>
+</snippet>

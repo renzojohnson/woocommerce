@@ -1,0 +1,14 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_locate_template', function ( \$template, \$template_name, \$template_path ) {
+	if ( '${{1:single-product/add-to-cart/simple.php}}' === \$template_name ) {
+		\$template = ${{2:plugin_dir_path( __FILE__ ) . 'templates/' . \$template_name}};
+	}
+	return \$template;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:filter:locate_template</tabTrigger>
+    <scope>source.php</scope>
+    <description>Override template location</description>
+</snippet>

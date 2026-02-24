@@ -1,0 +1,20 @@
+<snippet>
+    <content><![CDATA[
+// Uses wc_get_orders() — works with both HPOS and legacy.
+// NEVER use WP_Query for orders when HPOS may be active.
+\$orders = wc_get_orders( array(
+	'status'       => '${{1:processing}}',
+	'limit'        => ${{2:20}},
+	'meta_query'   => array(
+		array(
+			'key'   => '${{3:_custom_key}}',
+			'value' => '${{4:value}}',
+		),
+	),
+) );
+$0
+]]></content>
+    <tabTrigger>wc:hpos:query</tabTrigger>
+    <scope>source.php</scope>
+    <description>HPOS-compatible order query</description>
+</snippet>

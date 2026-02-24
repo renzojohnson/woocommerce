@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_order_number', function ( \$order_number, \$order ) {
+	return '${{1:ORD-}}' . \$order_number;
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:filter:order_number</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify displayed order number</description>
+</snippet>

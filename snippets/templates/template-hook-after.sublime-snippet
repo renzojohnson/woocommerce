@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_after_${{1:single_product_summary}}', function () {
+	${{2:echo '<div class="custom-after-content">';}}
+	$0
+}, ${{3:15}} );
+]]></content>
+    <tabTrigger>wc:template:after</tabTrigger>
+    <scope>source.php</scope>
+    <description>Add content after template</description>
+</snippet>

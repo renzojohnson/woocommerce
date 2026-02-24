@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_order_status_changed', function ( \$order_id, \$old_status, \$new_status, \$order ) {
+	${{1:// Order status changed from \$old_status to \$new_status.}}
+	$0
+}, 10, 4 );
+]]></content>
+    <tabTrigger>wc:action:order_status_changed</tabTrigger>
+    <scope>source.php</scope>
+    <description>When order status changes</description>
+</snippet>

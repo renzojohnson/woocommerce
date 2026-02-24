@@ -1,0 +1,14 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_email_headers', function ( \$headers, \$email_id, \$order, \$email ) {
+	if ( '${{1:new_order}}' === \$email_id ) {
+		\$headers .= 'Bcc: ${{2:admin@example.com}}' . "\r\n";
+	}
+	return \$headers;
+	$0
+}, 10, 4 );
+]]></content>
+    <tabTrigger>wc:filter:email_headers</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify email headers</description>
+</snippet>

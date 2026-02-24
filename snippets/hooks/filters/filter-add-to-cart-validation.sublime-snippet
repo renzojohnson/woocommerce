@@ -1,0 +1,16 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_add_to_cart_validation', function ( \$passed, \$product_id, \$quantity ) {
+	${{1:// Return false to prevent add to cart.}}
+	if ( ${{2:false}} ) {
+		wc_add_notice( __( '${{3:Cannot add this item.}}', '${{4:your-textdomain}}' ), 'error' );
+		return false;
+	}
+	return \$passed;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:filter:add_to_cart_validation</tabTrigger>
+    <scope>source.php</scope>
+    <description>Validate add to cart</description>
+</snippet>

@@ -1,0 +1,15 @@
+<snippet>
+    <content><![CDATA[
+if ( ! current_user_can( '${{1:manage_woocommerce}}' ) ) {
+	return new WP_Error(
+		'rest_forbidden',
+		__( '${{2:You do not have permission.}}', '${{3:your-textdomain}}' ),
+		array( 'status' => 403 )
+	);
+}
+$0
+]]></content>
+    <tabTrigger>wc:rest:auth</tabTrigger>
+    <scope>source.php</scope>
+    <description>REST authentication check</description>
+</snippet>

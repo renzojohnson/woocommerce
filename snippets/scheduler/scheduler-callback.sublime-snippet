@@ -1,0 +1,22 @@
+<snippet>
+    <content><![CDATA[
+add_action( '${{1:custom_scheduled_action}}', function ( ${{2:\$order_id}} ) {
+	try {
+		${{3:// Process scheduled task.}}
+		\$order = wc_get_order( ${{2}} );
+		if ( ! \$order ) {
+			return;
+		}
+		$0
+	} catch ( \Exception \$e ) {
+		wc_get_logger()->error(
+			'Scheduled action failed: ' . \$e->getMessage(),
+			array( 'source' => '${{4:custom-plugin}}' )
+		);
+	}
+} );
+]]></content>
+    <tabTrigger>wc:scheduler:callback</tabTrigger>
+    <scope>source.php</scope>
+    <description>Action callback handler</description>
+</snippet>

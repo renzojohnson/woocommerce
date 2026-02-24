@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_billing_fields', function ( \$fields ) {
+	${{1:// Modify billing fields.}}
+	return \$fields;
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:filter:billing_fields</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify billing fields</description>
+</snippet>

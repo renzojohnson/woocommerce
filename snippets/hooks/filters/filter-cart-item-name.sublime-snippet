@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_cart_item_name', function ( \$name, \$cart_item, \$cart_item_key ) {
+	${{1:// Modify product name in cart.}}
+	return \$name;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:filter:cart_item_name</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify cart item name</description>
+</snippet>

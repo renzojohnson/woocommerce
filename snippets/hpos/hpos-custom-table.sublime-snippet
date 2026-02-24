@@ -1,0 +1,23 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_installed', function () {
+	global \$wpdb;
+	\$table = \$wpdb->prefix . '${{1:custom_order_data}}';
+	if ( \$wpdb->get_var( \$wpdb->prepare( 'SHOW TABLES LIKE %s', \$table ) ) !== \$table ) {
+		\$charset = \$wpdb->get_charset_collate();
+		\$wpdb->query(
+			"CREATE TABLE \$table (
+				id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+				order_id BIGINT UNSIGNED NOT NULL,
+				${{2:custom_column}} ${{3:VARCHAR(255)}} DEFAULT NULL,
+				INDEX idx_order_id (order_id)
+			) \$charset"
+		);
+	}
+} );
+$0
+]]></content>
+    <tabTrigger>wc:hpos:custom_table</tabTrigger>
+    <scope>source.php</scope>
+    <description>Extend HPOS custom tables</description>
+</snippet>

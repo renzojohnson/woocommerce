@@ -1,0 +1,13 @@
+<snippet>
+    <content><![CDATA[
+/**
+ * Override by copying to: yourtheme/woocommerce/${{1:single-product/add-to-cart/simple.php}}
+ *
+ * @see https://woocommerce.com/document/template-structure/
+ */
+$0
+]]></content>
+    <tabTrigger>wc:template:override</tabTrigger>
+    <scope>source.php</scope>
+    <description>Override WC template in theme</description>
+</snippet>

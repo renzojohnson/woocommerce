@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_currency', function ( \$currency ) {
+	${{1:// Dynamically change currency.}}
+	return '${{2:EUR}}';
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:filter:currency</tabTrigger>
+    <scope>source.php</scope>
+    <description>Change store currency</description>
+</snippet>

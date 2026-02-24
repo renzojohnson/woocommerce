@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_add_to_cart', function ( \$cart_item_key, \$product_id, \$quantity, \$variation_id, \$variation, \$cart_item_data ) {
+	${{1:// Item added to cart.}}
+	$0
+}, 10, 6 );
+]]></content>
+    <tabTrigger>wc:action:add_to_cart</tabTrigger>
+    <scope>source.php</scope>
+    <description>After item added to cart</description>
+</snippet>

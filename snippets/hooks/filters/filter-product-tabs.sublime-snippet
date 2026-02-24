@@ -1,0 +1,18 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_product_tabs', function ( \$tabs ) {
+	\$tabs['${{1:custom_tab}}'] = array(
+		'title'    => __( '${{2:Custom Tab}}', '${{3:your-textdomain}}' ),
+		'priority' => ${{4:50}},
+		'callback' => function () {
+			${{5:echo '<h2>Custom Tab Content</h2>';}}
+		},
+	);
+	return \$tabs;
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:filter:product_tabs</tabTrigger>
+    <scope>source.php</scope>
+    <description>Add/remove product tabs</description>
+</snippet>

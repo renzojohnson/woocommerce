@@ -1,0 +1,18 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_checkout_fields', function ( \$fields ) {
+	${{1:// Add, remove, or modify checkout fields.}}
+	\$fields['billing']['${{2:billing_custom}}'] = array(
+		'type'     => '${{3:text}}',
+		'label'    => __( '${{4:Custom Field}}', '${{5:your-textdomain}}' ),
+		'required' => ${{6:true}},
+		'priority' => ${{7:120}},
+	);
+	return \$fields;
+	$0
+}, 10, 1 );
+]]></content>
+    <tabTrigger>wc:filter:checkout_fields</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify all checkout fields</description>
+</snippet>

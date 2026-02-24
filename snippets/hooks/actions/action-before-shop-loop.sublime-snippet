@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_before_shop_loop', function () {
+	${{1:// Before shop loop.}}
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:action:before_shop_loop</tabTrigger>
+    <scope>source.php</scope>
+    <description>Before product archive loop</description>
+</snippet>

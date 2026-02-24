@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_checkout_create_order', function ( \$order, \$data ) {
+	${{1:// Modify order before save.}}
+	\$order->update_meta_data( '${{2:_custom_key}}', ${{3:sanitize_text_field( \$data['custom_field'] )}} );
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:action:checkout_create_order</tabTrigger>
+    <scope>source.php</scope>
+    <description>During order creation</description>
+</snippet>

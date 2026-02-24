@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+\$result = WC()->cart->apply_coupon( '${{1:COUPON_CODE}}' );
+if ( \$result ) {
+	${{2:// Coupon applied.}}
+}
+$0
+]]></content>
+    <tabTrigger>wc:cart:coupon</tabTrigger>
+    <scope>source.php</scope>
+    <description>Apply coupon to cart</description>
+</snippet>

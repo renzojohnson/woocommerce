@@ -1,0 +1,9 @@
+<snippet>
+    <content><![CDATA[
+WC()->cart->empty_cart();
+$0
+]]></content>
+    <tabTrigger>wc:cart:empty</tabTrigger>
+    <scope>source.php</scope>
+    <description>Empty the cart</description>
+</snippet>

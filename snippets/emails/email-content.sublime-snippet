@@ -1,0 +1,21 @@
+<snippet>
+    <content><![CDATA[
+public function get_content_html() {
+	return wc_get_template_html(
+		\$this->template_html,
+		array(
+			'order'              => \$this->object,
+			'email_heading'      => \$this->get_heading(),
+			'additional_content' => \$this->get_additional_content(),
+			'sent_to_admin'      => ${{1:false}},
+			'plain_text'         => false,
+			'email'              => \$this,
+		)
+	);
+}
+$0
+]]></content>
+    <tabTrigger>wc:email:content</tabTrigger>
+    <scope>source.php</scope>
+    <description>Email body with template</description>
+</snippet>

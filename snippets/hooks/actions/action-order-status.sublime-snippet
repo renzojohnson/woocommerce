@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_order_status_${{1:completed}}', function ( \$order_id, \$order ) {
+	${{2:// Order reached ${{1}} status.}}
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:action:order_status</tabTrigger>
+    <scope>source.php</scope>
+    <description>Specific order status transition</description>
+</snippet>

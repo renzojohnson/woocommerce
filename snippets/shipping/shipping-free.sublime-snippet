@@ -1,0 +1,13 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_shipping_free_shipping_is_available', function ( \$is_available, \$package, \$shipping_method ) {
+	\$min_amount = ${{1:50}};
+	\$cart_total = WC()->cart->get_cart_contents_total();
+	return \$cart_total >= \$min_amount;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:shipping:free</tabTrigger>
+    <scope>source.php</scope>
+    <description>Free shipping threshold</description>
+</snippet>

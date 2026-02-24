@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_product_get_sale_price', function ( \$price, \$product ) {
+	${{1:// Modify sale price.}}
+	return \$price;
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:filter:sale_price</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify sale price</description>
+</snippet>

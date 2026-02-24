@@ -1,0 +1,15 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_process_product_meta', function ( \$post_id ) {
+	if ( isset( \$_POST['${{1:_custom_field}}'] ) ) {
+		\$product = wc_get_product( \$post_id );
+		\$product->update_meta_data( '${{1}}', sanitize_text_field( wp_unslash( \$_POST['${{1}}'] ) ) );
+		\$product->save();
+	}
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:action:process_product_meta</tabTrigger>
+    <scope>source.php</scope>
+    <description>Admin product save (legacy)</description>
+</snippet>

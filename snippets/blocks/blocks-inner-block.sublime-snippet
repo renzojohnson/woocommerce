@@ -1,0 +1,44 @@
+<snippet>
+    <content><![CDATA[
+use Automattic\WooCommerce\Blocks\Integrations\IntegrationInterface;
+
+class ${{1:Custom_Checkout_Block}} implements IntegrationInterface {
+
+	public function get_name() {
+		return '${{2:custom-block}}';
+	}
+
+	public function initialize() {
+		\$this->register_block_frontend_scripts();
+	}
+
+	public function get_script_handles() {
+		return array( '${{2}}-frontend' );
+	}
+
+	public function get_editor_script_handles() {
+		return array( '${{2}}-editor' );
+	}
+
+	public function get_script_data() {
+		return array(
+			'${{3:option}}' => get_option( '${{4:custom_option}}' ),
+		);
+	}
+
+	private function register_block_frontend_scripts() {
+		wp_register_script(
+			'${{2}}-frontend',
+			plugin_dir_url( __FILE__ ) . 'build/frontend.js',
+			array(),
+			'${{5:1.0.0}}',
+			true
+		);
+	}
+}
+$0
+]]></content>
+    <tabTrigger>wc:blocks:inner_block</tabTrigger>
+    <scope>source.php</scope>
+    <description>Register checkout inner block</description>
+</snippet>

@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_checkout_order_processed', function ( \$order_id, \$posted_data, \$order ) {
+	${{1:// Order created from checkout.}}
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:action:checkout_order_processed</tabTrigger>
+    <scope>source.php</scope>
+    <description>After checkout creates order</description>
+</snippet>

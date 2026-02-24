@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_cart_item_price', function ( \$price, \$cart_item, \$cart_item_key ) {
+	${{1:// Modify cart item price.}}
+	return \$price;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:filter:cart_item_price</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify cart item price display</description>
+</snippet>

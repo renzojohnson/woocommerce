@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+wc_add_notice(
+	__( '${{1:Something went wrong.}}', '${{2:your-textdomain}}' ),
+	'error'
+);
+$0
+]]></content>
+    <tabTrigger>wc:notice:error</tabTrigger>
+    <scope>source.php</scope>
+    <description>Add error notice</description>
+</snippet>

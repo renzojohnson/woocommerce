@@ -1,0 +1,26 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_product_data_tabs', function ( \$tabs ) {
+	\$tabs['${{1:custom_tab}}'] = array(
+		'label'    => __( '${{2:Custom}}', '${{3:your-textdomain}}' ),
+		'target'   => '${{1}}_product_data',
+		'class'    => array(),
+		'priority' => ${{4:70}},
+	);
+	return \$tabs;
+} );
+
+add_action( 'woocommerce_product_data_panels', function () {
+	echo '<div id="${{1}}_product_data" class="panel woocommerce_options_panel hidden">';
+	woocommerce_wp_text_input( array(
+		'id'    => '${{5:_custom_field}}',
+		'label' => __( '${{6:Custom Field}}', '${{3}}' ),
+	) );
+	echo '</div>';
+} );
+$0
+]]></content>
+    <tabTrigger>wc:admin:product_tab</tabTrigger>
+    <scope>source.php</scope>
+    <description>Custom product data tab</description>
+</snippet>

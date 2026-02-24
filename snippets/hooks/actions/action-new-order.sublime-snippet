@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_new_order', function ( \$order_id, \$order ) {
+	${{1:// New order created.}}
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:action:new_order</tabTrigger>
+    <scope>source.php</scope>
+    <description>When new order is created</description>
+</snippet>

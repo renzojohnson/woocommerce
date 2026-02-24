@@ -1,0 +1,16 @@
+<snippet>
+    <content><![CDATA[
+\$template = wc_locate_template(
+	'${{1:single-product/title.php}}',
+	'${{2:}}',
+	plugin_dir_path( __FILE__ ) . 'templates/'
+);
+if ( \$template ) {
+	include \$template;
+}
+$0
+]]></content>
+    <tabTrigger>wc:template:locate</tabTrigger>
+    <scope>source.php</scope>
+    <description>Locate template with custom path</description>
+</snippet>

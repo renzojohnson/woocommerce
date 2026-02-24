@@ -1,0 +1,18 @@
+<snippet>
+    <content><![CDATA[
+\$product = new WC_Product_Simple();
+\$product->set_name( '${{1:Product Name}}' );
+\$product->set_regular_price( '${{2:29.99}}' );
+\$product->set_description( '${{3:Product description.}}' );
+\$product->set_short_description( '${{4:Short description.}}' );
+\$product->set_sku( '${{5:SKU-001}}' );
+\$product->set_manage_stock( true );
+\$product->set_stock_quantity( ${{6:100}} );
+\$product->set_status( 'publish' );
+\$product->save();
+$0
+]]></content>
+    <tabTrigger>wc:create:product</tabTrigger>
+    <scope>source.php</scope>
+    <description>Create simple product</description>
+</snippet>

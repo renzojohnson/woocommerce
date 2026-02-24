@@ -1,0 +1,26 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'rest_api_init', function () {
+	register_rest_route( '${{1:custom/v1}}', '/${{2:items}}', array(
+		'methods'             => 'GET',
+		'callback'            => function ( WP_REST_Request \$request ) {
+			\$page     = \$request->get_param( 'page' ) ?: 1;
+			\$per_page = \$request->get_param( 'per_page' ) ?: 10;
+			${{3:// Fetch and return data.}}
+			return rest_ensure_response( array() );
+		},
+		'permission_callback' => function () {
+			return current_user_can( '${{4:manage_woocommerce}}' );
+		},
+		'args'                => array(
+			'page'     => array( 'type' => 'integer', 'default' => 1 ),
+			'per_page' => array( 'type' => 'integer', 'default' => 10 ),
+		),
+	) );
+} );
+$0
+]]></content>
+    <tabTrigger>wc:rest:get</tabTrigger>
+    <scope>source.php</scope>
+    <description>GET endpoint with parameters</description>
+</snippet>

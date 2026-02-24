@@ -1,0 +1,13 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_email_recipient_${{1:new_order}}', function ( \$recipient, \$order, \$email ) {
+	${{2:// Add additional recipient.}}
+	\$recipient .= ',${{3:manager@example.com}}';
+	return \$recipient;
+	$0
+}, 10, 3 );
+]]></content>
+    <tabTrigger>wc:filter:email_recipient</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify email recipient</description>
+</snippet>

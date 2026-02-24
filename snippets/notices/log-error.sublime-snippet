@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+wc_get_logger()->error(
+	${{1:'Error message: '}} . ${{2:\$e->getMessage()}},
+	array( 'source' => '${{3:custom-plugin}}' )
+);
+$0
+]]></content>
+    <tabTrigger>wc:log:error</tabTrigger>
+    <scope>source.php</scope>
+    <description>Log error to WC logger</description>
+</snippet>

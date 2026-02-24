@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+\$product = wc_get_product( ${{1:product_id}} );
+\$product->update_meta_data( '${{2:_custom_key}}', ${{3:'value'}} );
+\$product->save();
+$0
+]]></content>
+    <tabTrigger>wc:update:product_meta</tabTrigger>
+    <scope>source.php</scope>
+    <description>Update product meta data</description>
+</snippet>

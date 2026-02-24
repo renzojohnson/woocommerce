@@ -1,0 +1,34 @@
+
+  WooCommerce Snippets for Sublime Text
+  ======================================
+
+  172 curated code recipes for WooCommerce development.
+  Built from WooCommerce 10.5.2 source.
+
+  Quick Start:
+    1. Open any PHP file
+    2. Type  wc:  and browse the autocomplete menu
+    3. Press Tab to expand and jump between placeholders
+
+  Categories:
+    wc:action:*     Action hooks (30)
+    wc:filter:*     Filter hooks (30)
+    wc:get:*        CRUD read (5)
+    wc:create:*     CRUD write (4)
+    wc:query:*      Queries (10)
+    wc:cart:*       Cart (8)
+    wc:checkout:*   Checkout (8)
+    wc:rest:*       REST API (8)
+    wc:is:*         Conditionals (12)
+    wc:admin:*      Admin (8)
+    wc:email:*      Emails (5)
+    wc:hpos:*       HPOS (6)
+    wc:template:*   Templates (6)
+    wc:shipping:*   Shipping (6)
+    wc:scheduler:*  Action Scheduler (4)
+    wc:blocks:*     Blocks/Store API (5)
+
+  Documentation:
+    https://github.com/renzojohnson/woocommerce
+
+  Author: Renzo Johnson — https://renzojohnson.com

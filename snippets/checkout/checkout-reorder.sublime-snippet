@@ -1,0 +1,13 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_checkout_fields', function ( \$fields ) {
+	\$fields['${{1:billing}}']['${{2:billing_email}}']['priority'] = ${{3:5}};
+	\$fields['${{1}}']['${{4:billing_phone}}']['priority']         = ${{5:10}};
+	return \$fields;
+} );
+$0
+]]></content>
+    <tabTrigger>wc:checkout:reorder</tabTrigger>
+    <scope>source.php</scope>
+    <description>Reorder checkout fields</description>
+</snippet>

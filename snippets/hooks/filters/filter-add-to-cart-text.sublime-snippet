@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_product_add_to_cart_text', function ( \$text, \$product ) {
+	return __( '${{1:Buy Now}}', '${{2:your-textdomain}}' );
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:filter:add_to_cart_text</tabTrigger>
+    <scope>source.php</scope>
+    <description>Change add to cart button text</description>
+</snippet>

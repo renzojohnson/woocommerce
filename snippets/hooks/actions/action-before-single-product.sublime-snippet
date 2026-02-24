@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_before_single_product', function () {
+	global \$product;
+	${{1:// Before single product display.}}
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:action:before_single_product</tabTrigger>
+    <scope>source.php</scope>
+    <description>Before single product page</description>
+</snippet>

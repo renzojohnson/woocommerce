@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_get_price_html', function ( \$price_html, \$product ) {
+	${{1:// Modify price display.}}
+	return \$price_html;
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:filter:price_html</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify price HTML display</description>
+</snippet>

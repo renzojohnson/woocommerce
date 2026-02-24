@@ -1,0 +1,12 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_product_get_regular_price', function ( \$price, \$product ) {
+	${{1:// Modify regular price.}}
+	return \$price;
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:filter:regular_price</tabTrigger>
+    <scope>source.php</scope>
+    <description>Modify regular price</description>
+</snippet>

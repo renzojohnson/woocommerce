@@ -1,0 +1,15 @@
+<snippet>
+    <content><![CDATA[
+foreach ( WC()->cart->get_cart() as \$cart_item_key => \$cart_item ) {
+	\$product    = \$cart_item['data'];
+	\$product_id = \$cart_item['product_id'];
+	\$quantity   = \$cart_item['quantity'];
+	\$total      = \$cart_item['line_total'];
+	${{1:// Process cart item.}}
+}
+$0
+]]></content>
+    <tabTrigger>wc:cart:items</tabTrigger>
+    <scope>source.php</scope>
+    <description>Loop through cart items</description>
+</snippet>

@@ -1,0 +1,13 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_order_refunded', function ( \$order_id, \$refund_id ) {
+	\$order  = wc_get_order( \$order_id );
+	\$refund = wc_get_order( \$refund_id );
+	${{1:// Order refunded.}}
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:action:order_refunded</tabTrigger>
+    <scope>source.php</scope>
+    <description>When order is refunded</description>
+</snippet>

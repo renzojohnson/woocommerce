@@ -1,0 +1,16 @@
+<snippet>
+    <content><![CDATA[
+\$query = new WC_Product_Query( array(
+	'limit'    => ${{1:20}},
+	'status'   => 'publish',
+	'orderby'  => '${{2:date}}',
+	'order'    => 'DESC',
+	'return'   => 'objects',
+) );
+\$products = \$query->get_products();
+$0
+]]></content>
+    <tabTrigger>wc:query:product_query</tabTrigger>
+    <scope>source.php</scope>
+    <description>WC_Product_Query object</description>
+</snippet>

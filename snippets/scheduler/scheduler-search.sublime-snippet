@@ -1,0 +1,17 @@
+<snippet>
+    <content><![CDATA[
+\$actions = as_get_scheduled_actions( array(
+	'hook'     => '${{1:custom_scheduled_action}}',
+	'status'   => ${{2:ActionScheduler_Store::STATUS_PENDING}},
+	'group'    => '${{3:custom-group}}',
+	'per_page' => ${{4:10}},
+) );
+foreach ( \$actions as \$action_id => \$action ) {
+	${{5:// \$action->get_schedule()->get_date()}}
+}
+$0
+]]></content>
+    <tabTrigger>wc:scheduler:search</tabTrigger>
+    <scope>source.php</scope>
+    <description>Search scheduled actions</description>
+</snippet>

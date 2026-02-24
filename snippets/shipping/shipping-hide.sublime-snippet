@@ -1,0 +1,15 @@
+<snippet>
+    <content><![CDATA[
+add_filter( 'woocommerce_package_rates', function ( \$rates, \$package ) {
+	${{1:// Hide flat rate when free shipping is available.}}
+	if ( isset( \$rates['free_shipping:${{2:1}}'] ) ) {
+		unset( \$rates['flat_rate:${{3:2}}'] );
+	}
+	return \$rates;
+	$0
+}, 10, 2 );
+]]></content>
+    <tabTrigger>wc:shipping:hide</tabTrigger>
+    <scope>source.php</scope>
+    <description>Hide shipping methods conditionally</description>
+</snippet>

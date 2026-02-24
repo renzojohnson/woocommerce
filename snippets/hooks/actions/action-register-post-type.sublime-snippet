@@ -1,0 +1,11 @@
+<snippet>
+    <content><![CDATA[
+add_action( 'woocommerce_after_register_post_type', function () {
+	${{1:// Post types registered.}}
+	$0
+} );
+]]></content>
+    <tabTrigger>wc:action:register_post_type</tabTrigger>
+    <scope>source.php</scope>
+    <description>After WC post types register</description>
+</snippet>
