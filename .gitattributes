@@ -1,0 +1,4 @@
+# Exclude non-package files from release archives
+README.md export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
