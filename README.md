@@ -1,7 +1,7 @@
 # WooCommerce — Sublime Text Snippets
 
 [![Package Control](https://img.shields.io/packagecontrol/dt/WooCommerce?style=flat-square)](https://packagecontrol.io/packages/WooCommerce)
-[![WooCommerce](https://img.shields.io/badge/WooCommerce-10.5.2-7B5EA7?style=flat-square)](https://woocommerce.com/)
+[![WooCommerce](https://img.shields.io/badge/WooCommerce-10.5.2-96588a.svg?style=flat-square&logo=woocommerce&logoColor=white)](https://woocommerce.com/)
 [![Sublime Text](https://img.shields.io/badge/Sublime%20Text-3%20%7C%204-orange?style=flat-square)](https://www.sublimetext.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
